@@ -16,7 +16,7 @@ Before unicode there was the **ANSI** standard which can be still used. **ANSI**
 
 To use effectively **ANSI** or **UTF-8**, a file has to be safed with one of both properties. These options should be adjustable in an editor or else the editor shouldn´t be used.
 
-Also there exists a **UTF-8 BOM**(byte order mark). BOM tells if a string is encoded in [big-endian or little-endian](http://www.cs.umd.edu/class/sum2003/cmsc311/Notes/Data/endian.html). An example shows the [picture](https://www.w3.org/International/questions/qa-byte-order-mark.de#bomwhat)<sup>1</sup> below:
+Also there exists a **UTF-8 BOM**(byte order mark). BOM tells if a string is encoded in [big-endian or little-endian](http://www.cs.umd.edu/class/sum2003/cmsc311/Notes/Data/endian.html). An example shows the [picture by Richard Ishida, W3C](https://www.w3.org/International/questions/qa-byte-order-mark.en#bomwhat)<sup>1</sup> below:
 
 ![ERROR: No image was found!](https://www.w3.org/International/questions/images/bom.png)
 
