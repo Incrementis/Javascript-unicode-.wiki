@@ -5,4 +5,4 @@ Effective JavaScript "68 Specific Ways to Harness the Power of JavaScript" by Da
 
 [Unicode and JavaScript](http://2ality.com/2013/09/javascript-unicode.html) by Dr. Axel Rauschmayer
 
-picture<sup>1</sup> - [What is a byte-order mark?](https://www.w3.org/International/questions/qa-byte-order-mark.en) by Richard Ishida, W3C
+Superscript 1 - [What is a byte-order mark?](https://www.w3.org/International/questions/qa-byte-order-mark.en) by Richard Ishida, W3C
