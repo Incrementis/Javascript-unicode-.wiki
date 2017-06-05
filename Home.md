@@ -26,7 +26,7 @@ When unicode is appointed, it allows to use special characters like "_**ü**_", 
 
 
 ## Content
-The project contains two folder:
+The project contains two folders:
 
 1. "**ANSI**" folder contains the project files which have the **ANSI** property
 
