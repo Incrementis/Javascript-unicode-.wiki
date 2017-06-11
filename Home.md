@@ -42,7 +42,7 @@ The colored areas are just for a better readability in the wiki and are not part
 
 
 ### ANSI Folder
-The user interaction part, after using the default input value, could looks like the content as seen below by starting "**index.html**" in a web browser.
+The user interaction part, after using the default input value, could look like the content as seen below by starting "**index.html**" in a web browser.
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-unicode-/blob/master/wiki_images/Figure2.jpg)
 
