@@ -34,7 +34,7 @@ The project contains two folders:
  
 ### UTF-8 Folder
 
-The user interaction part, after using the default input value, could looks like the content as seen below by starting "**index.html**" in a web browser.
+The user interaction part, after using the default input value, could look like the content as seen below by starting "**index.html**" in a web browser.
 
 ![ERROR: No Image found!](https://github.com/Incrementis/Javascript-unicode-/blob/master/wiki_images/Figure1.jpg)
 
