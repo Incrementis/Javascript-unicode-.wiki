@@ -1,5 +1,9 @@
 # Welcome to the Javascript-unicode- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
+
 Unicode comes with different encoding standards. These are
 
 * **UTF-8**
