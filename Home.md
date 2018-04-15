@@ -1,6 +1,6 @@
 # Welcome to the Javascript-unicode- wiki!
 
-<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories">project!</a></sub>
 
 [:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-semicolon-third-rule-/wiki)|
 [NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-global-variables-ex-var-/wiki)
