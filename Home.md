@@ -16,7 +16,7 @@ Unicode comes with different encoding standards. These are
 
 * **UCS-2**
  
-Before unicode there was the **ANSI** standard which still can be used. **ANSI** it seems does not allow to employ more than one chosen language and its characters.
+Before unicode, there was the **ANSI** standard which still can be used. **ANSI** it seems does not allow to employ more than one chosen language and its characters.
 
 To adapt effectively **ANSI** or **UTF-8**, a file has to be safed with one of both properties. These options should be adjustable in an editor or else the editor shouldn´t be used.
 
